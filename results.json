@@ -1,0 +1,124 @@
+{
+  "temporal_cases": [
+    {
+      "fixture": "prior",
+      "cutoff": "2026-01-16",
+      "expected": [
+        "CONFLICT",
+        null
+      ],
+      "actual": [
+        "CONFLICT",
+        null
+      ],
+      "sql": [
+        "CONFLICT",
+        null
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "updated",
+      "cutoff": "2026-01-16",
+      "expected": [
+        "CONSISTENT",
+        21.7
+      ],
+      "actual": [
+        "CONSISTENT",
+        21.7
+      ],
+      "sql": [
+        "CONSISTENT",
+        21.7
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "prior",
+      "cutoff": "2026-01-14",
+      "expected": [
+        "CONFLICT",
+        null
+      ],
+      "actual": [
+        "CONFLICT",
+        null
+      ],
+      "sql": [
+        "CONFLICT",
+        null
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "updated",
+      "cutoff": "2026-01-14",
+      "expected": [
+        "CONFLICT",
+        null
+      ],
+      "actual": [
+        "CONFLICT",
+        null
+      ],
+      "sql": [
+        "CONFLICT",
+        null
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "updated",
+      "cutoff": "2025-12-17",
+      "expected": [
+        "NO_EVIDENCE",
+        null
+      ],
+      "actual": [
+        "NO_EVIDENCE",
+        null
+      ],
+      "sql": [
+        "NO_EVIDENCE",
+        null
+      ],
+      "passed": true
+    },
+    {
+      "fixture": "updated replica E",
+      "expected": "STALE_VALUE_OBSERVED",
+      "actual": "STALE_VALUE_OBSERVED",
+      "sql": "STALE_VALUE_OBSERVED",
+      "passed": true
+    },
+    {
+      "fixture": "updated replica F",
+      "expected": "STALE_VALUE_OBSERVED",
+      "actual": "STALE_VALUE_OBSERVED",
+      "sql": "STALE_VALUE_OBSERVED",
+      "passed": true
+    }
+  ],
+  "integrity_negative_controls": [
+    {
+      "case": "prior receipt with updated image",
+      "exit": 1,
+      "stderr": "knolo: Receipt bundle pack byte digest mismatch.",
+      "passed": true
+    },
+    {
+      "case": "updated receipt with prior image",
+      "exit": 1,
+      "stderr": "knolo: Receipt bundle pack byte digest mismatch.",
+      "passed": true
+    },
+    {
+      "case": "mutated updated image",
+      "exit": 1,
+      "stderr": "knolo: Receipt bundle pack byte digest mismatch.",
+      "passed": true
+    }
+  ],
+  "limitations": "Same manually selected D20 case and same author, not independent or held out. Both original and updated receipts verify; validity alone cannot determine dates or truth. SQL matches semantic result. The MCP transcript is separate; only receipt is verified, regenerate query to check excerpts. No live source revalidation, clinical inference, or guaranteed prize."
+}

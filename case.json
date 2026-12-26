@@ -1,0 +1,16 @@
+{
+  "case_id": "MMWR-74-41-p634-aerobic-only",
+  "purpose": "Publication provenance audit only, not a medical recommendation or clinical inference.",
+  "claim_key": "10.15585/mmwr.mm7441a2 / national aerobic-only category / women aged 18-44 / NHIS 2022 and 2024 / percentage",
+  "retrieved": "2026-12-23",
+  "records": [
+    {"id":"A","kind":"archived_original_abstract","value":27.1,"public_date":"2025-12-18","source":"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=8","locator":"p.634, abstract fourth sentence"},
+    {"id":"B","kind":"archived_original_table","value":21.7,"public_date":"2025-12-18","source":"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=10","locator":"p.636, Table 1, Total, Aerobic only; p.635 results confirms"},
+    {"id":"C","kind":"publisher_erratum","value":21.7,"public_date":"2026-01-15","source":"https://www.cdc.gov/mmwr/volumes/75/wr/mm7502a5.htm","locator":"p.32, DOI 10.15585/mmwr.mm7502a5; specifically corrects A","supersedes":"A"},
+    {"id":"D","kind":"publisher_current_abstract","value":21.7,"public_date":null,"work_publication_date":"2025-12-18","source":"https://www.cdc.gov/mmwr/volumes/74/wr/mm7441a2.htm","locator":"Abstract, highlighted correction; version first availability unknown","derived_from":["C"]},
+    {"id":"E","kind":"replica","value":27.1,"public_date":null,"work_publication_date":"2025-12-18","source":"https://mcah.berkeley.edu/publications/leisure-time-physical-activity-among-women-reproductive-age-united-states-2022-and-2024","locator":"Abstract; live page read Dec 23 2026; actual page posting date unknown"},
+    {"id":"F","kind":"replica","value":27.1,"public_date":null,"work_publication_date":"2025-12-18","source":"https://openalex.org/works/W4417465302","locator":"Abstract, web retrieval Dec 23; actual record version date unknown"}
+  ],
+  "other_categories":[25.1,6.1,47.2],
+  "notes":"Dates are nominal dated publication of archived issue/erratum, not verified historical web snapshots. Current record observation is separate. Numeric factual fields independently transcribed by the same author from public sources; no wholesale text copied."
+}
