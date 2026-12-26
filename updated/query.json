@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-1cd002fd3c59ac3f4322bedc58a144c6df15a0fa4669e063ba8021d3b5f6f61f",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-f/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-f\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"F\",\"kind\":\"replica\",\"value\":27.1,\"public_date\":null,\"work_publication_date\":\"2025-12-18\",\"source\":\"https://openalex.org/works/W4417465302\",\"locator\":\"Abstract, web retrieval Dec 23; actual record version date unknown\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 540,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-0d3106a0c0a26748889f4789ad01773fa056127e81b5b84c1f8345e0fcbbe3b7",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-a/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-a\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"A\",\"kind\":\"archived_original_abstract\",\"value\":27.1,\"public_date\":\"2025-12-18\",\"source\":\"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=8\",\"locator\":\"p.634, abstract fourth sentence\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 521,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-343e2290aa83198428f75b41778011ea6c95e0151de3b5ccc52be6f60ee346a1",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-d/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-d\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"D\",\"kind\":\"publisher_current_abstract\",\"value\":21.7,\"public_date\":null,\"work_publication_date\":\"2025-12-18\",\"source\":\"https://www.cdc.gov/mmwr/volumes/74/wr/mm7441a2.htm\",\"locator\":\"Abstract, highlighted correction; version first availability unknown\",\"derived_from\":[\"C\"]}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 595,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-55f630236c4b2b55daca1fa0d5affa0ff4f7790817b4c6992f30e07884fa692e",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-b/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-b\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"B\",\"kind\":\"archived_original_table\",\"value\":21.7,\"public_date\":\"2025-12-18\",\"source\":\"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=10\",\"locator\":\"p.636, Table 1, Total, Aerobic only; p.635 results confirms\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 547,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-ecb3a9538c9497d0c18ab13d65db614563d3b8c8abc2abb550876d3942191315",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-e/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-e\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"E\",\"kind\":\"replica\",\"value\":27.1,\"public_date\":null,\"work_publication_date\":\"2025-12-18\",\"source\":\"https://mcah.berkeley.edu/publications/leisure-time-physical-activity-among-women-reproductive-age-united-states-2022-and-2024\",\"locator\":\"Abstract; live page read Dec 23 2026; actual page posting date unknown\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 632,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-f3e25475e1e70570dcb57154c9496f67eba3c48a14c1766c94dae7fce7929e18",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-c/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-c\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"C\",\"kind\":\"publisher_erratum\",\"value\":21.7,\"public_date\":\"2026-01-15\",\"source\":\"https://www.cdc.gov/mmwr/volumes/75/wr/mm7502a5.htm\",\"locator\":\"p.32, DOI 10.15585/mmwr.mm7502a5; specifically corrects A\",\"supersedes\":\"A\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 542,
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_cfb68ee4f58d48e78d2fab84",
+      "stateRoot": "sha256-aa2fd552eb20cb91df0d7d7b3ddbfbe0886d7bdf0c37b380868870381a157543",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-bcce51c6f20c72b11705ca563cf8370d5d944a55a032c7f97e48e87b136159ba",
+      "match": "all"
+    }
+  ]
+}
