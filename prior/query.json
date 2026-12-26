@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "hits": [
+    {
+      "imageId": "skills",
+      "objectId": "sha256-0d3106a0c0a26748889f4789ad01773fa056127e81b5b84c1f8345e0fcbbe3b7",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-a/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-a\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"A\",\"kind\":\"archived_original_abstract\",\"value\":27.1,\"public_date\":\"2025-12-18\",\"source\":\"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=8\",\"locator\":\"p.634, abstract fourth sentence\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 521,
+      "stateRoot": "sha256-75c134345983f0a31971f0beba9604b096ff606f48a64d805a4b2ae59abb078c",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-12597b21e641cb0ab4eb566a45c054388d9e1c4ba372e3480a34113c94a886a1",
+      "receiptId": "qr_aa3e44628cf042b5a1e018fc",
+      "match": "all"
+    },
+    {
+      "imageId": "skills",
+      "objectId": "sha256-55f630236c4b2b55daca1fa0d5affa0ff4f7790817b4c6992f30e07884fa692e",
+      "kind": "chunk",
+      "excerpt": "source: skills/record-b/SKILL.md\nlocator: lines 1-11\n\n---\nname: record-b\ndescription: Publicly documented MMWR correction evidence record.\n---\n\nmmwr741 evidence record provenance\n\nRECORD_JSON {\"id\":\"B\",\"kind\":\"archived_original_table\",\"value\":21.7,\"public_date\":\"2025-12-18\",\"source\":\"https://stacks.cdc.gov/view/cdc/250844/cdc_250844_DS1.pdf#page=10\",\"locator\":\"p.636, Table 1, Total, Aerobic only; p.635 results confirms\"}\n\nPublication provenance only. Facts curated December 23, 2026; not clinical advice. No historical web snapshot is claimed.",
+      "start": 0,
+      "end": 547,
+      "stateRoot": "sha256-75c134345983f0a31971f0beba9604b096ff606f48a64d805a4b2ae59abb078c",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-12597b21e641cb0ab4eb566a45c054388d9e1c4ba372e3480a34113c94a886a1",
+      "receiptId": "qr_aa3e44628cf042b5a1e018fc",
+      "match": "all"
+    }
+  ],
+  "receipts": [
+    {
+      "imageId": "skills",
+      "receiptId": "qr_aa3e44628cf042b5a1e018fc",
+      "stateRoot": "sha256-75c134345983f0a31971f0beba9604b096ff606f48a64d805a4b2ae59abb078c",
+      "planRoot": "sha256-e64a0e0f0de20bf7bd74453ed00b9f817680def36ec6139db233df4085dbdaf0",
+      "resultRoot": "sha256-12597b21e641cb0ab4eb566a45c054388d9e1c4ba372e3480a34113c94a886a1",
+      "match": "all"
+    }
+  ]
+}
